@@ -1,20 +1,20 @@
 {
-  "name": "aws_cdk_lambda_layer_kubectl_v28",
-  "package": "aws-cdk.lambda-layer-kubectl-v28",
-  "version": "1.0.0",
-  "title": "مكتبة aws_cdk_lambda_layer_kubectl_v28 — مكتبة aws_cdk للغة APL للغة APL",
-  "description": "مكتبة aws_cdk للغة APL. كلمات عربية للغة APL تلف حزمة aws_cdk.",
-  "entry": "aws_cdk_lambda_layer_kubectl_v28_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aws-cdk.lambda-layer-kubectl-v28"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aws_cdk_lambda_layer_kubectl_v28"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aws_cdk_lambda_layer_kubectl_v28"
+ "name": "aws_cdk_lambda_layer_kubectl_v28",
+ "package": "aws-cdk.lambda-layer-kubectl-v28",
+ "version": "1.0.0",
+ "title": "مكتبة aws_cdk_lambda_layer_kubectl_v28 للغة APL",
+ "description": "مكتبة aws_cdk للغة APL. كلمات عربية للغة APL تلف حزمة aws_cdk.",
+ "entry": "aws_cdk_lambda_layer_kubectl_v28_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aws-cdk.lambda-layer-kubectl-v28"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aws_cdk_lambda_layer_kubectl_v28"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aws_cdk_lambda_layer_kubectl_v28"
 }
